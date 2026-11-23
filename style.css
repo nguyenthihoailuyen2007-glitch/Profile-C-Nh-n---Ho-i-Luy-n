@@ -1,0 +1,351 @@
+
+:root {
+    --green: #087b4d;
+    --cream: #fffef3;
+    --pink: #ffc5df;
+    --orange: #ff9d00;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 28px 14px;
+    background: #111216;
+    color: #242424;
+    font-family: "Be Vietnam Pro", sans-serif;
+}
+
+/* Khung chính */
+.sheet {
+    width: min(790px, 100%);
+    min-height: 1000px;
+    margin: auto;
+    padding: 38px 34px 25px 108px;
+    position: relative;
+    background: var(--cream);
+    overflow: hidden;
+}
+
+/* Thanh bên trái */
+.side-bar {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 58px;
+    background: var(--green);
+}
+
+.side-label {
+    position: absolute;
+    top: 28px;
+    left: 13px;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+}
+
+.side-label.bottom {
+    top: 220px;
+}
+
+.side-line {
+    position: absolute;
+    left: 38px;
+    width: 8px;
+    height: 94px;
+    background: var(--cream);
+}
+
+.side-line.one { top: 385px; }
+.side-line.two { top: 555px; }
+.side-line.three { top: 730px; }
+
+/* Phần đầu trang */
+.top {
+    display: grid;
+    grid-template-columns: 1fr 1.12fr;
+    gap: 36px;
+    align-items: center;
+    min-height: 310px;
+}
+
+/* Ảnh đại diện */
+.photo-wrap {
+    width: 100%;
+    max-width: 250px;
+    height: 245px;
+    margin: auto;
+    position: relative;
+    transform: rotate(-5deg);
+    border: 8px solid white;
+    background: #e7e5d8;
+}
+
+.photo-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.photo-placeholder {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: #e8d9cc;
+}
+
+/* Nhãn trang trí */
+.sticker {
+    position: absolute;
+    top: 18px;
+    right: -22px;
+    width: 74px;
+    height: 74px;
+    border-radius: 50%;
+    background: var(--pink);
+    color: #e91e76;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    font-size: 11px;
+    font-weight: bold;
+    transform: rotate(13deg);
+}
+
+.role-tags {
+    position: absolute;
+    bottom: -27px;
+    left: -10px;
+    display: flex;
+    gap: 12px;
+}
+
+.role-tags span {
+    padding: 6px 12px;
+    background: var(--orange);
+    font-size: 13px;
+    font-weight: bold;
+    transform: rotate(-7deg);
+}
+
+.role-tags span + span {
+    margin-top: 16px;
+    transform: rotate(4deg);
+}
+
+/* Giới thiệu */
+.intro {
+    padding-top: 8px;
+}
+
+.eyebrow {
+    color: var(--green);
+    font-size: 17px;
+    font-weight: 600;
+}
+
+h1 {
+    margin: 0;
+    color: var(--green);
+    font-size: 55px;
+}
+
+.intro p {
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* Trang trí màu hồng */
+.pink-dots {
+    position: absolute;
+    top: 34px;
+    right: 26px;
+    width: 70px;
+    height: 18px;
+    background: var(--pink);
+}
+
+/* Nội dung hai cột */
+.content {
+    display: grid;
+    grid-template-columns: 1.08fr .92fr;
+    gap: 44px;
+    margin-top: 25px;
+}
+
+.section {
+    margin-bottom: 28px;
+}
+
+.section-title {
+    color: #7d163d;
+    font-size: 21px;
+    border-bottom: 5px solid var(--pink);
+    display: inline-block;
+    margin-bottom: 18px;
+}
+
+.job {
+    margin-bottom: 20px;
+}
+
+.job h3,
+.edu h3 {
+    color: var(--green);
+    font-size: 14px;
+}
+
+.date {
+    color: #777;
+    font-size: 11px;
+    font-style: italic;
+}
+
+.job li,
+.edu li {
+    font-size: 11.5px;
+    line-height: 1.6;
+    margin-bottom: 3px;
+}
+
+.job ul,
+.edu ul {
+    padding-left: 18px;
+}
+
+.edu {
+    margin-bottom: 22px;
+}
+
+/* Kỹ năng */
+.skill-art {
+    position: relative;
+    height: 225px;
+}
+
+.bubble {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-weight: bold;
+}
+
+.bubble.green {
+    top: 15px;
+    left: 10px;
+    width: 105px;
+    height: 85px;
+    background: var(--green);
+    color: white;
+    transform: rotate(-7deg);
+}
+
+.bubble.orange {
+    top: 34px;
+    left: 100px;
+    width: 155px;
+    height: 88px;
+    background: var(--orange);
+    transform: rotate(-7deg);
+}
+
+.bubble.pink {
+    top: 110px;
+    left: 24px;
+    width: 170px;
+    height: 43px;
+    border-radius: 50%;
+    background: var(--pink);
+}
+
+.bubble.dark {
+    top: 163px;
+    left: 18px;
+    width: 230px;
+    min-height: 52px;
+    padding: 8px;
+    border-radius: 12px;
+    background: var(--green);
+    color: white;
+    transform: rotate(-4deg);
+}
+
+/* Trang trí bên phải */
+.decor {
+    position: absolute;
+    top: 355px;
+    right: 0;
+    width: 18px;
+    height: 42px;
+    border-left: 7px solid var(--pink);
+}
+
+/* Thông tin liên hệ */
+.contact {
+    margin-top: 18px;
+    padding: 10px 18px;
+    min-height: 58px;
+    border: 1px solid #c77d72;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 15px;
+    color: #8e2934;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.contact-icon {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background: #8e2934;
+    color: white;
+    display: grid;
+    place-items: center;
+}
+
+/* Giao diện điện thoại */
+@media (max-width: 650px) {
+    .sheet {
+        padding: 28px 18px 22px 76px;
+    }
+
+    .side-bar {
+        width: 43px;
+    }
+
+    .top,
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .photo-wrap {
+        width: 220px;
+        height: 220px;
+    }
+
+    .intro {
+        text-align: center;
+    }
+
+    .contact {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
